@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="pl">
+<head>
+    <meta charset="UTF-8">
+    <title>Portal o grach</title>
+
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            padding: 20px;
+        }
+
+        h1 {
+            text-align: center;
+        }
+
+        .login {
+            text-align: center;
+            margin-bottom: 30px;
+        }
+
+        input {
+            padding: 10px;
+            margin: 5px;
+        }
+
+        button {
+            padding: 10px 14px;
+            cursor: pointer;
+        }
+
+        #szukaj {
+            display: block;
+            margin: 25px auto;
+            width: 250px;
+        }
+
+        .karta {
+            border: 1px solid black;
+            padding: 12px;
+            margin: 12px;
+            border-radius: 4px;
+        }
+    </style>
+</head>
+<body>
+
+    <h1>Portal o grach komputerowych</h1>
+
+    <div class="login">
+        <input type="text" id="loginInput" placeholder="Wpisz login">
+        <button onclick="zaloguj()">Zaloguj się</button>
+        <p id="powitanie"></p>
+    </div>
+
+    <input type="text" id="szukaj" placeholder="Szukaj gry..." onkeyup="filtrujGry()">
+
+    <div id="listaGier"></div>
+
+    <script src="skrypt.js"></script>
+</body>
+</html>
